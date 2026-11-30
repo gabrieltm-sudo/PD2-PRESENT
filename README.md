@@ -9,7 +9,7 @@ O PRESENT usa blocos de 64 bits, chave de 80 bits e 31 rodadas seguidas de um XO
 - `GoldenModel/`: modelo de referência em C e vetores de teste.
 - `src/common/`: S-Box e implementação de uma rodada do PRESENT.
 - `src/arq1_iterativa/`: arquitetura iterativa, datapath e controle.
-- `tb/uma_rodada/`: testbench da primeira rodada.
+- `tb/rodada_unica/`: testbench da primeira rodada.
 - `tb/arq1_iterativa/`: testbench da arquitetura iterativa.
 - `docs/`: documentação e arquivos de projeto.
 
