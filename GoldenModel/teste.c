@@ -14,7 +14,6 @@ static void testarVetor(const char *nome, uint64_t plaintext, uint16_t key_high,
 }
 
 int main(void) {
-    // 1. Vetores oficiais do PRESENT-80 (para validar seu código C)
     // Saída esperada: 0x5579C1387B228445
     testarVetor("Oficial 1 (Tudo zero)", 0x0000000000000000ULL, 0x0000, 0x0000000000000000ULL);
 
